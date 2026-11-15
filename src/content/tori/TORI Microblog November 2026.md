@@ -1,7 +1,7 @@
 ---
 title: 'TO:RI Microblog - November 2026'
 description: ''
-pubDate: 'Nov 4 2025'
+pubDate: 'Nov 4 2026'
 heroImage: ''
 ---
 
