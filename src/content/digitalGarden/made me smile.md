@@ -16,3 +16,5 @@ A list of things in everyday life that made me pause and smile
 - Kids cawing at a crow
 - Fiddle playing busker
 - My phones weird screen pet that came built into the phone. Sometimes it falls over and gets dizzy. Sometimes it's wearing a seasonal outfit.
+- Person at an airport bar clinking glasses over a video chat
+- 
